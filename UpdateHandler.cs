@@ -422,15 +422,6 @@ namespace LastProjectChatBot
         public async Task HandleErrorAsync(ITelegramBotClient botClient, Exception exception, HandleErrorSource errorSource,CancellationToken cancellationToken)
         {
             Console.WriteLine($"Ошибка при обработке обновления: {exception.Message}");
-
-            //if (exception is Telegram.Bot.Exceptions.ApiRequestException apiEx && !string.IsNullOrEmpty(apiEx.Message))
-            //{
-            //    await botClient.SendMessage(-1 /* Здесь укажите реальный Chat ID */, "Возникла внутренняя ошибка. Попробуйте позже.", cancellationToken: cancellationToken);
-            //}
-            //else
-            //{
-            //    Console.WriteLine("Сообщение об ошибке невозможно передать пользователю.");
-            //}
         }
     }
 }
