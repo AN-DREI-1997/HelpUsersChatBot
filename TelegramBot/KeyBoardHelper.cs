@@ -37,7 +37,8 @@ namespace LastProjectChatBot.Telegram
             new[]
             {
                  InlineKeyboardButton.WithCallbackData("🗄️ IPS", "button_IPS"),
-                 InlineKeyboardButton.WithCallbackData("🏗️CAD", "button_CAD")
+                 InlineKeyboardButton.WithCallbackData("🏗️ CAD", "button_CAD"),
+                 InlineKeyboardButton.WithCallbackData("📋 Создать запрос", "button_ticket")
             }
             });
         }
@@ -53,6 +54,17 @@ namespace LastProjectChatBot.Telegram
             });
         }
 
+        public static InlineKeyboardMarkup ShowTicketsMenu()
+        {
+            return new InlineKeyboardMarkup(new[]
+            {
+                new[]
+                {
+                    InlineKeyboardButton.WithCallbackData("📝 Создать тикет", "ticket_create"),
+                    InlineKeyboardButton.WithCallbackData("📋 Мои тикеты", "ticket_list")
+                }
+            });
+        }
         public static async Task<InlineKeyboardMarkup> CreateKeyboardFromCAD(NpgsqlConnection _connection, int page = 1, int pageSize = 6)
         {
             var keyboardButtons = new List<List<InlineKeyboardButton>>();

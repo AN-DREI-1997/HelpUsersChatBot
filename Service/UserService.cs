@@ -12,7 +12,7 @@ namespace LastProjectChatBot.Service
     {
         public async Task<UserBD?> GetUserAsync(NpgsqlConnection connection, long telegramUserId, CancellationToken cancellationToken)
         {
-            string sql = "SELECT telegram_user_id, name FROM users WHERE telegram_user_id = @telegramUserId";
+            string sql = "SELECT telegram_user_id, name FROM users WHERE telegram_user_id = @telegramUserId"; 
 
             using (var command = new NpgsqlCommand(sql, connection))
             {

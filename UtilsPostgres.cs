@@ -14,7 +14,7 @@ namespace HelpUserChatBot
         public static NpgsqlConnection Connect(string connectionString)
         {
             NpgsqlConnection conn = new NpgsqlConnection(connectionString);
-            try
+            try 
             {
                 conn.Open();
             }

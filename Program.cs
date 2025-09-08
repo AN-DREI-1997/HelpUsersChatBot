@@ -14,7 +14,7 @@ namespace LastProjectChatBot
             // Проверяем наличие токена
             if (string.IsNullOrEmpty(connectionString))
             {
-                Console.WriteLine("Строка подлючения БД не найдена.");
+                Console.WriteLine("Строка подлючения БД не найдена."); 
                 return;
             }
             var conn = UtilsPostgres.Connect(connectionString);

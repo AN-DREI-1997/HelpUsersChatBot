@@ -13,9 +13,7 @@ namespace HelpUserChatBot.Models
         public string? Username { get; set; }
         public DateTime RegisteredAt { get; set; }
         public DateTime LastActivity { get; set; }
-
         public string Role {  get; set; }
-
         public bool isActivity { get; set; }
 
     }
